@@ -1,0 +1,366 @@
+[
+  {
+    "id": "p001",
+    "name": "Classic White Sneakers",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 8999
+  },
+  {
+    "id": "p002",
+    "name": "Black Running Shoes",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 12999
+  },
+  {
+    "id": "p003",
+    "name": "Blue Denim Jacket",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 7999
+  },
+  {
+    "id": "p004",
+    "name": "Red Cotton T-Shirt",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 2999
+  },
+  {
+    "id": "p005",
+    "name": "Black Leather Boots",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 15999
+  },
+  {
+    "id": "p006",
+    "name": "Green Hoodie",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 5999
+  },
+  {
+    "id": "p007",
+    "name": "Brown Leather Wallet",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 4999
+  },
+  {
+    "id": "p008",
+    "name": "Silver Watch",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 19999
+  },
+  {
+    "id": "p009",
+    "name": "Blue Jeans",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 6999
+  },
+  {
+    "id": "p010",
+    "name": "White Canvas Shoes",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 5999
+  },
+  {
+    "id": "p011",
+    "name": "Black Baseball Cap",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 2499
+  },
+  {
+    "id": "p012",
+    "name": "Gray Sweatshirt",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 4999
+  },
+  {
+    "id": "p013",
+    "name": "Brown Hiking Boots",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 13999
+  },
+  {
+    "id": "p014",
+    "name": "Pink Dress",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 8999
+  },
+  {
+    "id": "p015",
+    "name": "Black Sunglasses",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 7999
+  },
+  {
+    "id": "p016",
+    "name": "Navy Blue Polo Shirt",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 3999
+  },
+  {
+    "id": "p017",
+    "name": "Red High Heels",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 9999
+  },
+  {
+    "id": "p018",
+    "name": "Yellow Backpack",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 6999
+  },
+  {
+    "id": "p019",
+    "name": "White Button-Down Shirt",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 4999
+  },
+  {
+    "id": "p020",
+    "name": "Black Formal Shoes",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 11999
+  },
+  {
+    "id": "p021",
+    "name": "Purple Scarf",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 2999
+  },
+  {
+    "id": "p022",
+    "name": "Khaki Shorts",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 3499
+  },
+  {
+    "id": "p023",
+    "name": "Orange Athletic Shoes",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 10999
+  },
+  {
+    "id": "p024",
+    "name": "Blue Blazer",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 12999
+  },
+  {
+    "id": "p025",
+    "name": "Gold Necklace",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 24999
+  },
+  {
+    "id": "p026",
+    "name": "Striped Long Sleeve Shirt",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 3999
+  },
+  {
+    "id": "p027",
+    "name": "Brown Sandals",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 4999
+  },
+  {
+    "id": "p028",
+    "name": "Green Beanie",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 1999
+  },
+  {
+    "id": "p029",
+    "name": "Black Yoga Pants",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 4499
+  },
+  {
+    "id": "p030",
+    "name": "White Tennis Shoes",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 8999
+  },
+  {
+    "id": "p031",
+    "name": "Red Handbag",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 8999
+  },
+  {
+    "id": "p032",
+    "name": "Gray Cardigan",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 5999
+  },
+  {
+    "id": "p033",
+    "name": "Blue Slip-On Shoes",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 6999
+  },
+  {
+    "id": "p034",
+    "name": "Floral Print Blouse",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 4999
+  },
+  {
+    "id": "p035",
+    "name": "Black Belt",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 2999
+  },
+  {
+    "id": "p036",
+    "name": "Plaid Flannel Shirt",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 4499
+  },
+  {
+    "id": "p037",
+    "name": "Pink Ballet Flats",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 5999
+  },
+  {
+    "id": "p038",
+    "name": "Blue Crossbody Bag",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 6999
+  },
+  {
+    "id": "p039",
+    "name": "White Tank Top",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 1999
+  },
+  {
+    "id": "p040",
+    "name": "Black Loafers",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 9999
+  },
+  {
+    "id": "p041",
+    "name": "Silver Bracelet",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 4999
+  },
+  {
+    "id": "p042",
+    "name": "Denim Skirt",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 3999
+  },
+  {
+    "id": "p043",
+    "name": "Green Running Shoes",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 11999
+  },
+  {
+    "id": "p044",
+    "name": "Leather Jacket",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 19999
+  },
+  {
+    "id": "p045",
+    "name": "Brown Fedora Hat",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 3999
+  },
+  {
+    "id": "p046",
+    "name": "Burgundy Sweater",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 5999
+  },
+  {
+    "id": "p047",
+    "name": "White Sneakers High-Top",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 9999
+  },
+  {
+    "id": "p048",
+    "name": "Teal Tote Bag",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 5999
+  },
+  {
+    "id": "p049",
+    "name": "Cream Sweater Vest",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 4499
+  },
+  {
+    "id": "p050",
+    "name": "Black Combat Boots",
+    "category": "Shoes",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 12999
+  },
+  {
+    "id": "p051",
+    "name": "Rose Gold Earrings",
+    "category": "Accessories",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 7999
+  },
+  {
+    "id": "p052",
+    "name": "Olive Green Cargo Pants",
+    "category": "Clothing",
+    "image": "/placeholder.svg?height=300&width=300",
+    "price": 5999
+  }
+]

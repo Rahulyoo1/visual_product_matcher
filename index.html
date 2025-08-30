@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Product Matcher</title>
+    <meta name="description" content="Find visually similar products using AI-powered image matching">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="header__title">Visual Product Matcher</h1>
+            <p class="header__subtitle">Find similar products using image recognition</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <!-- Input Panel -->
+            <section class="input-panel" aria-label="Image Input">
+                <div class="input-panel__content">
+                    <div class="input-group">
+                        <label for="file-input" class="input-label">Upload Image</label>
+                        <input 
+                            type="file" 
+                            id="file-input" 
+                            accept="image/*" 
+                            class="file-input"
+                            aria-describedby="file-help"
+                        >
+                        <p id="file-help" class="input-help">Choose an image file to find similar products</p>
+                    </div>
+
+                    <div class="input-divider">
+                        <span>or</span>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="url-input" class="input-label">Image URL</label>
+                        <div class="url-input-group">
+                            <input 
+                                type="url" 
+                                id="url-input" 
+                                placeholder="https://example.com/image.jpg"
+                                class="url-input"
+                                aria-describedby="url-help"
+                            >
+                            <button type="button" id="load-url-btn" class="btn btn--primary">Load</button>
+                        </div>
+                        <p id="url-help" class="input-help">Enter a direct link to an image</p>
+                    </div>
+
+                    <button type="button" id="clear-btn" class="btn btn--secondary">Clear</button>
+                </div>
+            </section>
+
+            <!-- Preview Card -->
+            <section class="preview-card" aria-label="Query Image Preview">
+                <div class="preview-card__content">
+                    <div id="preview-placeholder" class="preview-placeholder">
+                        <div class="preview-placeholder__icon">📷</div>
+                        <p class="preview-placeholder__text">Upload or enter an image URL to get started</p>
+                    </div>
+                    <div id="preview-loading" class="preview-loading hidden">
+                        <div class="skeleton skeleton--image"></div>
+                        <p>Processing image...</p>
+                    </div>
+                    <div id="preview-image" class="preview-image hidden">
+                        <img id="query-image" alt="Query image" class="preview-image__img">
+                    </div>
+                    <div id="preview-error" class="preview-error hidden">
+                        <div class="error-icon">⚠️</div>
+                        <p class="error-message"></p>
+                        <button type="button" id="retry-btn" class="btn btn--primary">Retry</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Controls -->
+            <section class="controls" aria-label="Search Controls">
+                <div class="controls__row">
+                    <div class="control-group">
+                        <label for="similarity-slider" class="control-label">
+                            Similarity Threshold: <span id="similarity-value">70</span>%
+                        </label>
+                        <div class="slider-group">
+                            <input 
+                                type="range" 
+                                id="similarity-slider" 
+                                min="0" 
+                                max="100" 
+                                value="70"
+                                class="slider"
+                                aria-describedby="slider-help"
+                            >
+                            <input 
+                                type="number" 
+                                id="similarity-input" 
+                                min="0" 
+                                max="100" 
+                                value="70"
+                                class="similarity-input"
+                            >
+                        </div>
+                        <p id="slider-help" class="control-help">Filter products by minimum similarity score</p>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="sort-select" class="control-label">Sort by</label>
+                        <select id="sort-select" class="select">
+                            <option value="similarity">Highest Similarity</option>
+                            <option value="category">Category</option>
+                            <option value="price">Price</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="controls__row">
+                    <div class="control-group control-group--full">
+                        <label for="search-input" class="control-label">Search Products</label>
+                        <input 
+                            type="search" 
+                            id="search-input" 
+                            placeholder="Search by name or category..."
+                            class="search-input"
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress Bar -->
+            <div id="progress-bar" class="progress-bar hidden">
+                <div class="progress-bar__fill"></div>
+                <p class="progress-bar__text">Computing similarity scores...</p>
+            </div>
+
+            <!-- Results Grid -->
+            <section class="results" aria-label="Similar Products">
+                <div id="results-loading" class="results-loading hidden">
+                    <div class="results-grid">
+                        <!-- Loading skeletons will be inserted here -->
+                    </div>
+                </div>
+
+                <div id="results-empty" class="results-empty hidden">
+                    <div class="empty-icon">🔍</div>
+                    <h3>No similar products found</h3>
+                    <p>Try lowering the similarity threshold or uploading a different image</p>
+                </div>
+
+                <div id="results-grid" class="results-grid">
+                    <!-- Product cards will be inserted here -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Visual Product Matcher. <a href="#docs" class="footer__link">Documentation</a></p>
+        </div>
+    </footer>
+
+    <!-- Hidden canvas for image processing -->
+    <canvas id="processing-canvas" style="display: none;"></canvas>
+
+    <script src="utils/imageFeatures.js"></script>
+    <script src="utils/similarity.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
